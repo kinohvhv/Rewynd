@@ -1,7 +1,7 @@
 {
-  "version": "2.3",
-  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.3.zip",
-  "sha256": "15b343d8fc33b9b93925fb15b79620768d17e48d02d13c13882347afdb34d4d0",
-  "size": 43054395,
-  "notes": "Pop-up and recording dot in games, an update button, how much room your clips take, and Stretch to 16:9 by itself for games you pick."
+  "version": "2.4",
+  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.4.zip",
+  "sha256": "5608b3df7cfe873fbe421d66b8fc558d60cd74b87d9f247721ca5e264484d42a",
+  "size": 43070316,
+  "notes": "Search, favourites, rename and delete in My clips, and a shortcut that marks a moment in your clips."
 }

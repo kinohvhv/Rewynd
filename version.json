@@ -1,7 +1,7 @@
 {
-  "version": "2.9",
-  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.9.zip",
-  "sha256": "c6476c281c03b523eb43ee81ad3688d768f13e19f2460dfcc188ff09665a863e",
-  "size": 43120110,
-  "notes": "Rewynd warns you when Valorant hides itself from recording. Saving is a lot faster, also after alt-tabbing. Green dot, a sound when you press the key, and bug fixes."
+  "version": "2.10",
+  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.10.zip",
+  "sha256": "9ee60339936dd5ca5f9e7701b4fa935dd5e0229d132fcf6e652412b68d9f8c2e",
+  "size": 43119904,
+  "notes": "Rewynd's own sounds are much quieter and have a volume slider. \"Clip captured\" goes away quickly. A clearer warning when a game hides itself, and faster sound when saving."
 }

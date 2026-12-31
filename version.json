@@ -1,7 +1,7 @@
 {
-  "version": "2.5",
-  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.5.zip",
-  "sha256": "09fe9f8b655a9b88105f9f07a7ba9dae0e9241f41fd2eed64946d55d408e5924",
-  "size": 43074572,
-  "notes": "The short freeze at a resolution switch is black now, and Record desktop can be turned off to keep your desktop out of your clips."
+  "version": "2.6",
+  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.6.zip",
+  "sha256": "88db6093fdaadf64fecfcc775435cfac1333ece2b052f27fddc95de073c551f2",
+  "size": 43091279,
+  "notes": "Record a whole match, with a button, a shortcut or by itself for every game."
 }

@@ -1,7 +1,7 @@
 {
-  "version": "2.7",
-  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.7.zip",
-  "sha256": "7208679d469cb9373e95f36104a4f5c68dabcb583551edf080806320929d0aad",
-  "size": 43098926,
-  "notes": "Upright videos for TikTok and Shorts, and saving for YouTube or Discord with one click."
+  "version": "2.8",
+  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.8.zip",
+  "sha256": "4f10acce688908555472848a2d8e9946c32247e569f001a5ca60a40301c4e3e8",
+  "size": 43098899,
+  "notes": "The Video and General settings have their own Settings tab."
 }

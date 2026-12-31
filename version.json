@@ -1,7 +1,7 @@
 {
-  "version": "2.4",
-  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.4.zip",
-  "sha256": "5608b3df7cfe873fbe421d66b8fc558d60cd74b87d9f247721ca5e264484d42a",
-  "size": 43070316,
-  "notes": "Search, favourites, rename and delete in My clips, and a shortcut that marks a moment in your clips."
+  "version": "2.5",
+  "file": "https://raw.githubusercontent.com/kinohvhv/Rewynd/HEAD/Rewynd-Windows-2.5.zip",
+  "sha256": "09fe9f8b655a9b88105f9f07a7ba9dae0e9241f41fd2eed64946d55d408e5924",
+  "size": 43074572,
+  "notes": "The short freeze at a resolution switch is black now, and Record desktop can be turned off to keep your desktop out of your clips."
 }
